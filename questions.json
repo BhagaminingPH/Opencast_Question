@@ -1,0 +1,73 @@
+{
+  "topic": "Opencast Mining",
+  "items": [
+    {
+      "id": 1,
+      "question": "1. Define opencast mining, where is it applicable?",
+      "answer": "Opencast mining is a surface mining method that extracts minerals or rocks from an open pit dug into the ground after removing the overlying soil and rock (overburden).\n\nWhere is it applicable:\nOpencast mining is applicable when:\n1. Minerals are found near the earth's surface.\n2. The deposit is large and spread over a wide area.\n3. The overburden is not very thick.",
+      "note": "याद करने की ट्रिक: Near Surface + Large Deposit + Less Overburden"
+    },
+    {
+      "id": 2,
+      "question": "2. What are the advantages and disadvantages of opencast mining over underground mining?",
+      "answer": "Advantages:\n1 low Cost: opencast mining is cheaper then underground mining. \n2. High production: it produces a large amount of minerals. \n3. More Safety: it is safer than under ground mining. \n4. Easy operation: Machines can be opperation easily. \n5. Better Ventilation: Natural Ventilation is available \n\nDisadvantages \n1. Land Damage: it damages the surface of the land. \n2. limited Depth: it is suitable only for shallow deposits. \n3. weather problem: work is effected by rain and bad weather. \n4. More overburden: A large amount of overburden most be removed. \n5. Environmental pollution: it causes dust noise and pollution.",
+      "note": ""
+    },
+    {
+      "id": 3,
+      "question": "3. Define stripping ratio. What is the difference b/w overall stripping ratio?",
+      "answer": "Stripping ratio is the ratio of the quantity of waste rock removed to te quantity of Coal or mineral mined. \n\nFormula: \n stripping ratio = waste/coal \n*it is usually expressed in tonnes of waste per tonne of coal \n\nDifference b/w overll and Beak-even stripping ratio. \n\nOverall Stripping Ratio \n1. it is the actual ration of total wast to total coal. \n2.it is calculated from the total mine quantity. \n3.it shows the actual stripping condition of the mine \n\nBreak-even stripping ratio \n1.it is the maximum economical ratio of wast to coal. \n2.it is calculated from mining cost and coal value. \n3.it shows whether mining is economical. ",
+      "note": "•Overall = Actual waste / total coal \n•Breack-even = Maximum economical waste / coal"
+    },
+    {
+      "id": 4,
+      "question": "4. Define Quarriable limit and ultimate pit limit.",
+      "answer": "Quarriable limit: \n Quarriable limit is the maximum depth or boundary up to which a mineral deposit can be mined economically by quarrying. \n\nUltimate pit limit: \nultimate pit limit is the final boundary of an open pit mine beyound which further mining is not economical.",
+      "note": ""
+    },
+    {
+      "id": 5,
+      "question": "5. Write short notes on: a) Placer mining b) Dredging c) Hydraulic mining d) Auger mining",
+      "answer": "a)Placer mining: \nPlacer mining is a method of mining in which valuable minerals are recovered from sand, gravel or river deposits ex- Gold, Tin and Diamonds.\n\nb) Dredging: \n Dredging is a method of mining in which minerals are removed from the bottom of rivers, lakes or seas using dredging machines. \n use:it is used to recover sand, gravel, tin and gold. \n\nc) Hydraulic mining: \n Hydraulic mining is a method of mining in which a hight-pressure water jet is used to break and wash away loose soil and rock \n the valuable minerals are then separated from the material. \n\nd) Auger mining: \n Auger mining is a method of mining in which coal is extracted by using a lorge ratiating drill called an auger. \n it is mainly used to recover coal from exposed seams near the surface",
+      "note": ""
+    },
+    {
+      "id": 6,
+      "question": "6. What factors affect the choice of opencast mining method?",
+      "answer": "The choice of Opencast Mining method depends on the following factors: \n1. Nature of Deposit: Type and shape of mineral deposit. \n2. Depth of Deposit: How deep the mineral is located. \n3. Thickness of Deposit: Thickness of the mineral seam. \n4. Overburden: Amount of soil and rock above the mineral. \n5. Geological Conditions: Nature of rocks and ground conditions. \n6. Production Rate: Required quantity of mineral production. \n7. Cost: Total cost of mining operations. \n8. Equipment: Availability of mining machinery.\n9. Safety: Safety of workers and equipment.\n10. Environmental Conditions: Effect on land, water and surroundings.",
+      "note": "Nature – Depth – Thickness – Overburden – Geology – Production – Cost – Equipment – Safety – Environment"
+    },
+    {
+      "id": 7,
+      "question": "7. What points are considered during preparation of Pre-feasibility Report for an opencast mine?",
+      "answer": "The following points are considered while preparing a Pre-feasibility Report for an opencast mine: \n1. Location: Location of the mine. \n 2. Geology: Type and nature of mineral deposit. \n3. Reserves: Quantity of available minerals. \n4. Mining Method: Suitable method of mining. \n5. Production: Expected production capacity. \n6. Overburden: Amount of soil and rock to be removed. \n7. Equipment: Required machines and equipment. \n8. Manpower: Number of workers required. \n9. Cost: Estimated cost of mining. \n10. Safety and Environment: Safety of workers and environmental protection. \n11. Transportation: Arrangement for transport of minerals. \n12. Profitability: Expected income and profit from the mine.",
+      "note": "Location → Geology → Reserves → Mining → Production → Overburden → Equipment → Manpower → Cost → Safety → Transportation → Profit."
+    },
+    {
+      "id": 8,
+      "question": "8.Define Bench. Draw a neat sketch and show Bench Height, Bench Width, Bench Slope, Berm.",
+      "answer": "A bench is a step-like working platform made in an opencast mine for the removal of overburden and minerals. \n\n Neat Sketch of Bench (photo link) https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-OhyphenhyphenRGQi2ZfDzgj16ekRLpKtBbDk8T2eEkFoxD7KV3qM1qwDYgVFRf1-DIviABXgBJOM1c8eNeFklx7x7VxI5vpBQYslYLFBYzEoS5hOz-zJI7KFwUBCH4pws7pSnh_OKKqgcvWqHCxOc/s1600/Benching-1.jpg \n\nImportant Parts \n1. Bench Height: Vertical distance between two consecutive bench levels.\n2. Bench Width: Horizontal width of the working platform of a bench.\n3. Bench Slope: Inclination of the bench face with the horizontal.\n4. Berm: A horizontal strip or ledge between two bench faces. It helps catch falling rocks and improves safety.",
+      "note": ""
+    },
+    {
+      "id": 9,
+      "question": "9.What are the factors governing Bench Height in manual and mechanized opencast mines?",
+      "answer": "The following factors govern the bench height: \n1. Nature of Rock: Hard or soft nature of rocks.\n2. Type of Equipment: Machines used in mining.\n3. Method of Working: Manual or mechanized mining.\n4. Safety: Safe working conditions.\n5. Height of Excavator: Capacity and reach of excavator.\n6. Drilling and Blasting: Drilling and blasting requirements.",
+      "note": "R – E – M – S – H – D \n• R = Rock \n• E = Equipment \n• M = Method \n• S = Safety \n• H = Height of Excavator \n• D = Drilling and Blasting"
+    },
+    {
+      "id": 10,
+      "question": "10.What is Box Cut? Why is it made?",
+      "answer": "A Box Cut is the first opening made in an opencast mine to start mining operations. \n\nWhy is it made?\n1. To expose the mineral deposit.\n2. To provide space for mining work.\n3. To provide access to the mineral.\n4. To start opencast mining operations.",
+      "note": ""
+    },
+    {
+      "id": 11,
+      "question": "11.Explain the advantages and disadvantages of larger bench height. Why 30m bench is not allowed in manual mines?",
+      "answer": "Advantages of Larger Bench Height \n1. Less number of benches are required.\n2. Less space is needed for working.\n3. Production can be increased.\n4. Less drilling and blasting arrangements are needed. \n\nDisadvantages of Larger Bench Height \n1. More difficult to control blasting.\n2. Chances of slope failure increase.\n3. Loading and transportation become difficult.\n4. Safety risk for workers increases. \n\nWhy 30 m bench is not allowed in manual mines? \n\nA 30 m bench is not allowed in manual mines because:\n1. It is difficult for workers to handle manually.\n2. It increases the risk of falling rocks.\n3. It is difficult to control loose materials.\n4. It creates safety problems for workers.",
+      "note": ""
+    }
+    
+    
+  ]
+}
