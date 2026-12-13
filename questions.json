@@ -66,6 +66,24 @@
       "question": "11.Explain the advantages and disadvantages of larger bench height. Why 30m bench is not allowed in manual mines?",
       "answer": "Advantages of Larger Bench Height \n1. Less number of benches are required.\n2. Less space is needed for working.\n3. Production can be increased.\n4. Less drilling and blasting arrangements are needed. \n\nDisadvantages of Larger Bench Height \n1. More difficult to control blasting.\n2. Chances of slope failure increase.\n3. Loading and transportation become difficult.\n4. Safety risk for workers increases. \n\nWhy 30 m bench is not allowed in manual mines? \n\nA 30 m bench is not allowed in manual mines because:\n1. It is difficult for workers to handle manually.\n2. It increases the risk of falling rocks.\n3. It is difficult to control loose materials.\n4. It creates safety problems for workers.",
       "note": ""
+    },
+    {
+      "id": 12,
+      "question": "12. What factors decide the bench width in opencast mines? Explain with DGMS guidelines?",
+      "answer": "Bench width is decided by the following factors:\n 1. Height of Bench: Higher benches generally require more width for safety.\n 2. Size of Machine: The width depends on the size of excavators and other machines.\n 3. Dumper Width: Enough space is required for dumpers to move safely.\n 4. Working Space: Sufficient space is needed for loading and other mining operations.\n 5. Safety: Proper width is required to prevent accidents and provide safe movement.\n 6. Geological Conditions: The nature and stability of rocks also affect bench width.\n\n DGMS Guidelines (Important for Exam)\n According to DGMS guidelines and Coal Mines Regulations, 2017, Regulation 106(5):\n \n The width of a bench should not be less than the following:\n 1. Machine Width + 2 metres\n 2. 3 × Dumper Width (if dumpers are used).\n 3. Bench Height",
+      "note": "DGMS = M + D + H\n •M = Machine width + 2 m\n •D = 3 times Dumper width\n •H = Bench height"
+    },
+    {
+      "id": 13,
+      "question": "13. Explain Overall Pit Slope and Bench Slope. What information is necessary for slope design?",
+      "answer": "1. Overall Pit Slope\n Definition: Overall pit slope is the angle made by the entire pit wall with the horizontal ground.\n हिंदी में: पूरी खदान की बाहरी दीवार का क्षैतिज जमीन के साथ बनने वाला कोण Overall Pit Slope कहलाता है।\n\n 2. Bench Slope\n Definition: Bench slope is the angle made by the bench face with the horizontal ground.\n हिंदी में: बेंच की खड़ी सतह का क्षैतिज जमीन के साथ बनने वाला कोण Bench Slope कहलाता है। \n\nimg:\nhttps://drive.google.com/file/d/1XboURevywp4SGEumDamgADKGX9WRr4CL/view?usp=sharing \n\n 3. Information Necessary for Slope Design \n The following information is required: \n 1. Geological Conditions: Type of rocks and soil. \n 2. Rock Strength: Strength of rocks. \n 3. Groundwater: Water present inside the ground. \n 4. Faults and Joints: Cracks and weak zones in rocks. \n 5. Bench Height: Height of each bench. \n 6. Slope Angle: Required angle of the slope. \n 7. Mining Method: Method used for mining. \n 8. Weather Conditions: Rainfall and other weather conditions.",
+      "note": "G – R – W – F – B – S – M – W\n •G = Geological conditions\n •R = Rock strength\n •W = Water\n •F = Faults and joints\n •B = Bench height\n •S = Slope angle\n •M = Mining method\n •W = Weather"
+    },
+    {
+      "id": 14,
+      "question": "14. What is Haul Road? Explain design of haul roads - width, gradient, super-elevation and drainage system?",
+      "answer": "1. Haul Road\n Definition: A haul road is a road used by dumpers and trucks to transport minerals and waste materials in an opencast mine.\n हिंदी में: ओपनकास्ट खदान में डंपर और ट्रक से कोयला, खनिज और मिट्टी ले जाने वाले रास्ते को Haul Road कहते हैं। \n\n 2. Design of Haul Road\n (A) Width (चौड़ाई)\n→Road should be wide enough for safe movement of vehicles.\n→It depends on the width of the largest dumper.\n→Proper width helps to avoid accidents.\n (B) Gradient (ढलान)\n →Gradient means the slope of the road.\n →It should not be too steep.\n →It helps vehicles to move safely.\n (C) Super-elevation (सड़क का एक तरफ ऊँचा होना)\n →It means raising the outer edge of the road at a curve.\n →It helps vehicles to turn safely.\n →It reduces the risk of vehicles overturning. \n\nimg:\nhttps://drive.google.com/file/d/1-J0LLxEYsLWFAQu6lTSwAg_kwF5-9zy8/view?usp=sharing \n\n (D) Drainage System (पानी निकासी व्यवस्था)\n→Proper drainage should be provided on the road.\n→It removes rainwater from the road.\n→It prevents water accumulation and road damage",
+      "note": "W – G – S – D \n•W = Width\n•G = Gradient \n•S = Super-elevation \n•D = Drainage"
     }
     
     
