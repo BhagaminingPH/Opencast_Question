@@ -254,7 +254,7 @@
         qaData.forEach((item, index) => {
             const faqItem = document.createElement('div');
             // सिर्फ पहला आइटम डिफ़ॉल्ट रूप से खुला रहेगा
-            faqItem.className = index === 19 ? 'faq-item active' : 'faq-item';
+            faqItem.className = index === 0 ? 'faq-item unactive' : 'faq-item';
 
             faqItem.innerHTML = `
                 <button type="button" class="faq-question" onclick="toggleFaq(this)">
