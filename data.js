@@ -541,5 +541,259 @@ const qaData = [
         answer:`
             <P></P>
         `    
+    },
+    {
+      question: `********* Unit 1 and 2 *****`,
+      answer: `<b> Unit 1 to 2 </b>`,
+    },
+    {
+      question: `1. Define Opencast Mining. Write its limitations.`,
+      answer: `<p>
+        <b>Definition:</b><br>
+        Open-cast mining is a method of mining in which minerals are extracted from the earth by removing the surface soil and rocks.<br>
+        <b>Limitations of Open-cast Mining:</b><br>
+        <ol>
+            <li>Limited Depth: It is suitable only up to a certain depth.</li>
+            <li>Land Damage: It damages the land surface.</li>
+            <li>Air Pollution: It produces a lot of dust.</li>
+            <li>Noise Pollution: Machines and blasting create noise.</li>
+            <li>Water Problem: Rainwater can enter the mine.</li>
+            <li>High Overburden: Removing extra soil and rocks increases cost.</li>
+        </ol>
+        <div class="note-box">
+        <b>Note- याद करने की ट्रिक:</b><br>
+            <br>• Depth – गहराई की सीमा
+            <br>• Land – जमीन खराब होना
+            <br>• Air – वायु प्रदूषण
+            <br>• Noise – शोर
+            <br>• Water – पानी की समस्या
+            <br>• Cost – खर्च बढ़ना
+            
+        </div>
+        </p>`,
+    },
+    {
+      question: `2. What is Placer Mining? Write its applications.`,
+      answer: `<b>Definition:</b><br>
+P              lacer mining is a method of mining in which valuable minerals are separated from sand, gravel and soil by using water.<br>
+                <b>Applications of Placer Mining:</b><br>
+                <ol>
+                    <li>Gold: Used to extract gold from river sand.</li>
+                    <li>Tin: Used to extract tin from sand and gravel.</li>
+                    <li>Diamond: Used to recover diamonds from river deposits.</li>
+                    <li>Platinum: Used to extract platinum from sand deposits.</li>
+                    <li>Heavy Minerals: Used to recover heavy minerals from beach sand.</li>
+                </ol>
+                <div class="note-box">
+                <b>Note- याद करने की ट्रिक:</b>
+                    <br>- Gold – सोना
+                    <br>- Tin – टिन
+                    <br>- Diamond – हीरा
+                    <br>- Platinum – प्लैटिनम
+                    <br>- Heavy Minerals – भारी खनिज
+                    
+                </div>
+                `,
+    },
+    {
+      question: `3. What is Sluicing in mining?`,
+      answer: `
+        <b>Definition:</b><br>
+        Sluicing is a method of mining in which water is used to separate valuable minerals from sand and gravel through a long channel called a sluice box.<br>
+
+        (Hindi Meaning): इस विधि में पानी की मदद से रेत और बजरी से कीमती खनिज अलग किए जाते हैं। इसके लिए एक लंबी नाली (Sluice Box) का उपयोग किया जाता है।<br>
+        <b>Working (कार्य विधि):</b>
+        <ol>
+            <li>Sand and gravel are put into the sluice box.</li>
+            <li>Water flows through the channel.</li>
+            <li>Heavy minerals settle at the bottom.</li>
+            <li>Light materials are washed away.</li>
+            <li>Valuable minerals are collected.</li>
+        </ol>
+        <div class="note-box">
+        <b>Note- याद करने की ट्रिक:</b>
+            <br>- Sand – रेत डालना
+            <br>- Water – पानी बहाना
+            <br>- Heavy – भारी खनिज नीचे बैठना
+            <br>- Light – हल्की मिट्टी बह जाना
+            <br>- Collect – खनिज इकट्ठा करना
+            
+        </div>
+      
+      `,
+    },
+    {
+      question: `4. Define Auger Mining. Where is it used?`,
+      answer: `
+        <b>Definition:</b><br>
+        Auger mining is a method of mining in which coal is extracted by using a rotating drill called an auger.<br>
+        (Hindi Meaning): इस विधि में घूमने वाली ड्रिल मशीन (Auger) की मदद से कोयला निकाला जाता है।<br><br>
+        <b>Where is it used? (इसका उपयोग कहाँ होता है?)</b>
+        <ol>
+            <li>It is used in open-cast coal mines.</li>
+            <li>It is used where coal is exposed on the highwall.</li>
+            <li>It is used to extract coal left behind in the mine.</li>
+            <li>It is suitable for thin and shallow coal seams.</li>
+
+        </ol>
+        <div class="note-box">
+        <b>Note- याद करने की ट्रिक:</b>
+            <br>- Open-cast mine – खुली खदान
+            <br>- Highwall – खदान की ऊँची दीवार
+            <br>- Leftover coal – बचा हुआ कोयला
+            <br>- Thin seam – पतली कोयले की परत
+            
+        </div>
+      `,
+    },
+    {
+      question: `5. What is Hydraulic Mining? Explain briefly.`,
+      answer: `<b>Definition:</b><br>
+            Hydraulic mining is a method of mining in which high-pressure water jets are used to break and remove soil, sand and soft rocks to extract valuable minerals.<br>
+
+            (Hindi Meaning): इस विधि में तेज दबाव वाले पानी से मिट्टी, रेत और नरम चट्टानों को हटाकर खनिज निकाले जाते हैं।<br>
+            <b>Working (कार्य विधि):</b>
+            <ol>
+                <li>High-pressure water is used.</li>
+                <li>Water breaks the soil and soft rocks.</li>
+                <li>The loosened material flows with water.</li>
+                <li>Valuable minerals are separated and collected.</li>
+            </ol>
+            <div class="note-box">
+            <b>Note- याद करने की ट्रिक:</b>
+                <br>- Water – पानी
+                <br>- Break – मिट्टी तोड़ना
+                <br>- Flow – पानी के साथ बहना
+                <br>- Collect – खनिज इकट्ठा करना
+                
+                
+            </div>
+        `,
+    },
+    {
+      question: `6. What is Dredging? Write its uses in mining.`,
+      answer: `
+        <b>Definition:</b><br>
+        Dredging is a method of mining in which sand, gravel and minerals are removed from the bottom of rivers, lakes or seas using a dredging machine.<br>
+        (Hindi Meaning): इस विधि में मशीन की मदद से नदी, झील या समुद्र के तल से रेत, बजरी और खनिज निकाले जाते हैं।<br>
+        <b>Uses of Dredging in Mining:</b>
+        <ol>
+            <li>Gold: Used to extract gold from river beds.</li>
+            <li>Tin: Used to extract tin from river deposits.</li>
+            <li>Sand: Used to collect sand from river beds.</li>
+            <li>Gravel: Used to collect gravel from water bodies.</li>
+            <li>Minerals: Used to recover valuable minerals from underwater deposits.</li>
+        </ol>
+        <div class="note-box">
+            <b>Note- याद करने की ट्रिक:</b>
+            <br>- Gold – सोना
+            <br>- Tin – टिन
+            <br>- Sand – रेत
+            <br>- Gravel – बजरी
+            <br>- Minerals – खनिज
+                
+        </div>
+      `,
+    },
+    {
+      question: `7. What are the conditions favouring the adoption of Opencast Mining?`,
+      answer: `
+        <b>Definition:</b><br>
+        Opencast mining is suitable when minerals are available near the earth's surface and can be extracted easily.<br>
+
+        <b>Conditions favouring Opencast Mining:</b>
+        <ol>
+            <li>Shallow Deposits: Minerals are available near the surface.</li>
+            <li>Thick Seams: Coal seams are thick.</li>
+            <li>Soft Rocks: Rocks and soil can be removed easily.</li>
+            <li>Less Overburden: Less soil and rocks are present above the minerals.</li>
+            <li>Large Deposit: A large quantity of minerals is available.</li>
+            <li>Suitable Land: The land is suitable for mining operations.</li>
+            <li>Low Cost: Mining cost is less than underground mining.</li>
+            
+        </ol>
+        <div class="note-box">
+            <b>Note- याद करने की ट्रिक:</b>
+            <br>Opencast Mining = Shallow + Thick + Soft + Less + Large + Suitable + Low Cost.
+                
+        </div>
+        `,
+    },
+    {
+      question: `8. Define Ultimate Pit Limit.`,
+      answer: `<b>Definition:</b><br>
+        Ultimate Pit Limit is the final boundary or maximum depth up to which an opencast mine can be safely and economically worked.<br>
+        (Hindi Meaning): Ultimate Pit Limit खदान की वह अंतिम सीमा है, जहाँ तक खुली खदान (Opencast Mine) में सुरक्षित और कम खर्च में खनन किया जा सकता है।<br><br>
+        <b>Main Points:</b>
+        <ol>
+            <li>It decides the final size of the mine.</li>
+            <li>It shows the maximum depth of mining.</li>
+            <li>It depends on the cost of mining.</li>
+            <li>It depends on the safety of mine slopes.</li>
+            <li>It helps to get maximum profit.</li>
+
+        </ol>
+        <div class="note-box">
+            <b>Note- याद करने की ट्रिक:</b>
+            <br>- Final Boundary – अंतिम सीमा
+            <br>- Maximum Depth – अधिकतम गहराई
+            <br>- Safety – सुरक्षा
+            <br>- Cost – खर्च
+            <br>- Profit – मुनाफा
+                
+        </div>
+        `,
+    },
+    {
+      question: `9. Define Stripping Ratio. Write its importance.`,
+      answer: `<b>Definition:</b><br>
+        Stripping Ratio is the ratio of the quantity of overburden (waste material) removed to the quantity of coal or useful mineral extracted.<br>
+        (Hindi Meaning): एक टन कोयला निकालने के लिए कितनी मिट्टी और बेकार चट्टान हटानी पड़ती है, उसे Stripping Ratio कहते हैं।<br>
+        <br><b>Formula:</b><br>
+        \[
+        \text{Stripping Ratio}=\frac{\text{Overburden}}{\text{Coal}}
+        \]
+
+        <br><b>Example:</b><br>
+
+        If 100 cubic metres of overburden is removed to extract 20 tonnes of coal:
+        \[
+        SR=\frac{100}{20}=5
+        \]
+
+        <br>Stripping Ratio = 5:1
+        <br><br><b>Importance of Stripping Ratio:</b>
+        <ol>
+            <li>Cost: It helps to calculate mining cost.</li>
+            <li>Profit: It helps to estimate mine profit.</li>
+            <li>Planning: It helps in mine planning.</li>
+            <li>Selection: It helps to select mining methods.</li>
+            <li>Decision: It helps to decide whether mining is economical or not.</li>
+        </ol>
+        `,
+
+    },
+    {
+      question: `10. What is Quarriable Limit?`,
+      answer: `<b>Definition:</b><br>
+        Quarriable Limit is the maximum depth or boundary up to which minerals can be extracted economically by opencast mining.<br>
+        (Hindi Meaning): Quarriable Limit वह अधिकतम सीमा या गहराई है, जहाँ तक खुली खदान (Opencast Mining) से खनिज निकालना आर्थिक रूप से फायदेमंद होता है।<br><br>
+        <b>Main Points:</b>
+        <ol>
+            <li>It decides the mining boundary.</li>
+            <li>It depends on the cost of mining.</li>
+            <li>It depends on the quantity of minerals.</li>
+            <li>It helps to decide the depth of mining</li>
+
+        </ol>
+        <div class="note-box">
+            <b>Note- याद करने की ट्रिक:</b>
+            <br>- Boundary – सीमा
+            <br>- Cost – खर्च
+            <br>- Minerals – खनिज
+            <br>- Depth – गहराई
+        </div>
+        `,
     }
+    
 ];
