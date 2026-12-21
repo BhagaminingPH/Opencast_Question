@@ -44,7 +44,7 @@
             color: #ffffff;
             text-align: center;
             padding: 18px 20px;
-            margin-bottom: 20px;
+            margin-bottom: 16px;
             border-radius: 12px;
             box-shadow: 0 8px 20px rgba(29, 78, 216, 0.18);
         }
@@ -59,6 +59,45 @@
             font-size: 0.85rem;
             opacity: 0.9;
             margin-top: 4px;
+        }
+
+        /* सर्च सेक्शन (मौजूदा थीम के अनुसार) */
+        .search-box {
+            margin-bottom: 16px;
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 12px 16px;
+            font-size: 0.95rem;
+            color: var(--text-main);
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+            outline: none;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .search-input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .search-input:focus {
+            border-color: var(--accent);
+            box-shadow: 0 4px 12px rgba(29, 78, 216, 0.12);
+        }
+
+        .no-results {
+            text-align: center;
+            color: var(--text-muted);
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 20px;
+            font-size: 0.95rem;
+            display: none;
         }
 
         /* हर प्रश्न-उत्तर कार्ड */
@@ -180,23 +219,6 @@
             overflow: hidden;
         }
 
-        .faq-answer th,
-        .faq-answer td {
-            border: 1px solid #cbd5e1;
-            padding: 9px 10px;
-            text-align: left;
-        }
-
-        .faq-answer th {
-            background-color: #eff6ff;
-            color: #1e3a8a;
-            font-weight: 600;
-        }
-
-        .faq-answer tr:nth-child(even) td {
-            background-color: #f8fafc;
-        }
-
         .note-box {
             background-color: #fffbeb;
             border-left: 4px solid #f59e0b;
@@ -206,8 +228,36 @@
             color: #78350f;
             font-size: 0.92rem;
         }
+      
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
 
-        
+        table {
+            width: 100%;
+            min-width: 750px;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+            line-height: 1.5;
+        }
+
+        th {
+            background-color: #e5e7eb;
+            color: #111;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
 
         /* छोटे मोबाइल स्क्रीन के लिए fine-tuning */
         @media (max-width: 480px) {
@@ -222,6 +272,11 @@
 
             .header-box h1 {
                 font-size: 1.25rem;
+            }
+
+            .search-input {
+                padding: 11px 14px;
+                font-size: 0.92rem;
             }
 
             .faq-question {
@@ -244,17 +299,29 @@
             <p>Question &amp; Answer Notes</p>
         </div>
 
+        <!-- सर्च सेक्शन -->
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-input" 
+                placeholder="प्रश्न खोजें (Search question)..."
+                oninput="filterQuestions()"
+            >
+        </div>
+
         <div id="qa-container"></div>
+        <div id="no-results" class="no-results">कोई प्रश्न नहीं मिला।</div>
     </div>
 
     <script src="data.js"></script>
     <script>
         const container = document.getElementById('qa-container');
+        const noResultsMsg = document.getElementById('no-results');
 
         qaData.forEach((item, index) => {
             const faqItem = document.createElement('div');
-            // सिर्फ पहला आइटम डिफ़ॉल्ट रूप से खुला रहेगा
-            faqItem.className = index === 0 ? 'faq-item unactive' : 'faq-item';
+            faqItem.className = index === 151 ? 'faq-item unactive' : 'faq-item';
 
             faqItem.innerHTML = `
                 <button type="button" class="faq-question" onclick="toggleFaq(this)">
@@ -286,6 +353,26 @@
             if (!isAlreadyOpen) {
                 currentItem.classList.add('active');
             }
+        }
+
+        // प्रश्न सर्च करने का फ़ंक्शन
+        function filterQuestions() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            const faqItems = document.querySelectorAll('.faq-item');
+            let visibleCount = 0;
+
+            faqItems.forEach((item) => {
+                const questionText = item.querySelector('.question-text').textContent.toLowerCase();
+                if (questionText.includes(query)) {
+                    item.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    item.style.display = 'none';
+                    item.classList.remove('active'); // छुपे हुए कार्ड को बंद रखें
+                }
+            });
+
+            noResultsMsg.style.display = visibleCount === 0 ? 'block' : 'none';
         }
     </script>
 
