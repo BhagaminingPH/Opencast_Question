@@ -1,6 +1,6 @@
 const qaData = [
     {
-        question: `1. Define opencast mining, where is it applicable?`,
+        question: `<p>1. Define opencast mining, where is it applicable? <span class="corner-blink">V.V.I</span></p>`,
         answer: `
             <p>Opencast mining is a surface mining method that extracts minerals or rocks from an open pit dug into the ground after removing the overlying soil and rock (<b>overburden</b>).</p>
             
@@ -19,7 +19,7 @@ const qaData = [
         `
     },
     {
-        question: `2. What are the advantages and disadvantages of opencast mining over underground mining?`,
+        question: `2. What are the advantages and disadvantages of opencast mining over underground mining?<span class="corner-blink">V.V.I</span>`,
         answer: `<p>
             <b>Advantages:</b><br>
             <ol>
@@ -42,7 +42,7 @@ const qaData = [
         `
     },
     {
-        question: `3. Define stripping ratio. What is the difference b/w overall stripping ratio?`,
+        question: `3. Define stripping ratio. What is the difference b/w overall stripping ratio?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Stripping ratio is the ratio of the quantity of waste rock removed to te quantity of Coal or mineral mined.<br><br>
 
@@ -149,7 +149,7 @@ const qaData = [
         `
     },
     {
-        question: `8.Define Bench. Draw a neat sketch and show Bench Height, Bench Width, Bench Slope, Berm.`,
+        question: `8.Define Bench. Draw a neat sketch and show Bench Height, Bench Width, Bench Slope, Berm.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>
                 A bench is a step-like working platform made in an opencast mine for the removal of overburden and minerals.
@@ -168,7 +168,7 @@ const qaData = [
         `
     },
     {
-        question: `9.What are the factors governing Bench Height in manual and mechanized opencast mines?`,
+        question: `9.What are the factors governing Bench Height in manual and mechanized opencast mines?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>
                 The following factors govern the bench height:<br>
@@ -317,7 +317,7 @@ const qaData = [
         `
     },
     {
-        question: `14. What is Haul Road? Explain design of haul roads - width, gradient, super-elevation and drainage system?`,
+        question: `14. What is Haul Road? Explain design of haul roads - width, gradient, super-elevation and drainage system?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>
                 <b>1. Haul Road</b><br>
@@ -382,7 +382,7 @@ const qaData = [
         `
     },
     {
-        question: `16. What are the problems created by water in opencast mines? Explain control measures of water.`,
+        question: `16. What are the problems created by water in opencast mines? Explain control measures of water.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>1. Problems Created by Water (पानी से होने वाली समस्याएँ)</b> 
                 <ol>
@@ -463,7 +463,7 @@ const qaData = [
         `
     },
     {
-        question:`18. What is Waste Dump? Explain internal dump vs external dump and factors for dump layout.`,
+        question:`18. What is Waste Dump? Explain internal dump vs external dump and factors for dump layout.<span class="corner-blink">V.V.I</span>`,
         answer:`
             <b>1. What is a Waste Dump?</b><br>
             A waste dump (also called an overburden dump) is a planned place in mining where unwanted soil, rock, and waste material are piled.<br><br>
@@ -698,7 +698,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       `,
     },
     {
-      question: `7. What are the conditions favouring the adoption of Opencast Mining?`,
+      question: `7. What are the conditions favouring the adoption of Opencast Mining? <span class="corner-blink">V.V.I</span>`,
       answer: `
         <b>Definition:</b><br>
         Opencast mining is suitable when minerals are available near the earth's surface and can be extracted easily.<br>
@@ -802,7 +802,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       answer: `Section B – Long Answer Questions (5–10 Marks)`,
     },
     {
-      question: `11. Explain the various factors affecting the choice of Opencast Mining methods.`,
+      question: `11. Explain the various factors affecting the choice of Opencast Mining methods.<span class="corner-blink">V.V.I</span>`,
       answer: `The following factors affect the choice of Opencast Mining methods:
             <ol>
                 <li>Nature of Deposit: Type and nature of minerals.</li>
@@ -923,7 +923,7 @@ P              lacer mining is a method of mining in which valuable minerals are
         `,
     },
     {
-      question: `15. Explain the design of bench height in manual and mechanized Opencast Mining.`,
+      question: `15. Explain the design of bench height in manual and mechanized Opencast Mining.<span class="corner-blink">V.V.I</span>`,
       answer: `Bench height is the vertical distance between the top and bottom of a bench in an opencast mine.
 
             Bench height depends on the method of mining, equipment and safety.<br>
@@ -994,7 +994,7 @@ P              lacer mining is a method of mining in which valuable minerals are
         `,
     },
     {
-      question: `17. Explain the factors considered for designing bench width in manual and mechanized Opencast Mining. `,
+      question: `17. Explain the factors considered for designing bench width in manual and mechanized Opencast Mining. <span class="corner-blink">V.V.I</span>`,
       answer: `Bench width is the horizontal distance between the two sides of a bench in an opencast mine.<br>
             The following factors are considered while designing bench width:<br>
             <b>1.Factors for Manual Opencast Mining</b>
@@ -1040,7 +1040,7 @@ P              lacer mining is a method of mining in which valuable minerals are
             `,
     },
     {
-      question: `19. Describe the different types of entry (Mode of Entry) used in surface mining.`,
+      question: `19. Describe the different types of entry (Mode of Entry) used in surface mining.<span class="corner-blink">V.V.I</span>`,
       answer: `Mode of entry means the way used to enter a mineral deposit in surface mining.<br>
         The main types of entry are given below:
         <ol>
@@ -1074,8 +1074,7 @@ P              lacer mining is a method of mining in which valuable minerals are
         `,
     },
     {
-      question: `20. Explain the important considerations during the preparation of a Pre-feasibility Report for an Opencast
-                    Mine.`,
+      question: `20. Explain the important considerations during the preparation of a Pre-feasibility Report for an Opencast Mine.<span class="corner-blink">V.V.I</span>`,
       answer: `A Pre-feasibility Report is a preliminary study of a mining project. It helps to decide whether the mine is technically and economically suitable or not.<br>
         The following points are considered while preparing the report:
         <ol>
@@ -1103,7 +1102,7 @@ P              lacer mining is a method of mining in which valuable minerals are
             `,
     },
     {
-      question: `21. Differentiate between Opencast Mining and Underground Mining.`,
+      question: `21. Differentiate between Opencast Mining and Underground Mining.<span class="corner-blink">V.V.I</span>`,
       answer: `Opencast mining and underground mining are two methods of extracting minerals from the earth. Their main differences are given below:<br>
             <b>Difference Between Opencast Mining and Underground Mining:</b>
             <div class="table-container">
@@ -1409,7 +1408,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `26. Draw a neat labelled diagram of an Opencast Mine and explain its important terminologies.`,
+      question: `26. Draw a neat labelled diagram of an Opencast Mine and explain its important terminologies.<span class="corner-blink">V.V.I</span>`,
       answer: `1. Diagram of an Opencast Mine<br>
         <img src="https://webhelp.micromine.com/mm/21.0/English/Content/mmpit/Resources/Images/pit_slope_scheme.png" height="300" width="320">
         <br>2. Important Terminologies of Opencast Mine
@@ -1703,7 +1702,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       answer: `Long Answer Questions (5–10 Marks)`,
     },
     {
-      question: `9. Explain the design considerations of Haul Roads in Opencast Mines.`,
+      question: `9. Explain the design considerations of Haul Roads in Opencast Mines.<span class="corner-blink">V.V.I</span>`,
       answer: `Haul Road is a road used for the movement of dumpers, trucks and other vehicles in an opencast mine.<br>
 
         The following points should be considered while designing Haul Roads:<br>
@@ -1750,7 +1749,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `11. Describe the various methods of controlling water in an Opencast Mine.`,
+      question: `11. Describe the various methods of controlling water in an Opencast Mine.<span class="corner-blink">V.V.I</span>`,
       answer: `Water control means collecting and removing unwanted rainwater and groundwater from an opencast mine.<br>
 
         <b>Methods of Water Control:</b>
@@ -1767,7 +1766,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `12. Explain the factors governing Rock Slope Stability.`,
+      question: `12. Explain the factors governing Rock Slope Stability.<span class="corner-blink">V.V.I</span>`,
       answer: `Rock Slope Stability means the ability of a rock slope to remain stable without sliding, falling or collapsing.<br>
 
         <b>Factors Governing Rock Slope Stability:</b>
@@ -1784,7 +1783,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `13. Describe the procedure for designing a safe Open Pit Slope.`,
+      question: `13. Describe the procedure for designing a safe Open Pit Slope.<span class="corner-blink">V.V.I</span>`,
       answer: `Open Pit Slope is the inclined side wall of an open pit mine.<br>
             Safe slope design means designing the mine slope to prevent sliding, falling and collapsing of rocks.<br>
 
@@ -1915,7 +1914,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `19. Explain the construction and working principle of a Down The Hole (DTH) Drill.`,
+      question: `19. Explain the construction and working principle of a Down The Hole (DTH) Drill.<span class="corner-blink">V.V.I</span>`,
       answer: `A Down The Hole (DTH) Drill is a drilling machine used to make deep holes in hard rocks. In this drill, the hammer is placed near the drill bit, inside the hole.<br>
         <b>1. Construction (Main Parts)</b><br>
         The main parts of a DTH Drill are:
@@ -1987,7 +1986,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `21. Compare DTH Drill and Wagon Drill.`,
+      question: `21. Compare DTH Drill and Wagon Drill.<span class="corner-blink">V.V.I</span>`,
       answer: `DTH Drill and Wagon Drill are both used for drilling holes in rocks in opencast mines. But their construction and working principles are different.<br>
             <b>Difference between DTH Drill and Wagon Drill</b>
 
@@ -2040,7 +2039,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `22. Explain the factors affecting the selection of drilling machines in Opencast Mining.`,
+      question: `22. Explain the factors affecting the selection of drilling machines in Opencast Mining.<span class="corner-blink">V.V.I</span>`,
       answer: `A drilling machine is used to make holes in rocks for blasting in opencast mines. The selection of a drilling machine depends on different factors.<br>
 
         <b>Important Factors</b>
@@ -2128,7 +2127,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       answer: `Long Answer Questions (5–10 Marks)`,
     },
     {
-      question: `29. Explain the important factors influencing blast design in Opencast Mines.`,
+      question: `29. Explain the important factors influencing blast design in Opencast Mines.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>Introduction</b><br>
         Blast design means planning the blasting operation in an opencast mine. It depends on different factors.
 
@@ -2147,8 +2146,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `30. Explain the important blast parameters: Burden, Spacing, Depth of Hole, Bench Height, Hole Diameter,
-        Subgrade Drilling and Stemming.`,
+      question: `30. Explain the important blast parameters: Burden, Spacing, Depth of Hole, Bench Height, Hole Diameter, Subgrade Drilling and Stemming.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>ntroduction</b><br>
             Blast parameters are the important factors used in planning blasting operations in opencast mines. They help in proper and safe rock breaking.<br>
 
@@ -2193,7 +2191,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `2. Classify explosives used in Open Cast Mines.`,
+      question: `2. Classify explosives used in Open Cast Mines.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>Introduction</b><br>
         Explosives are chemical substances used in mining to break rocks. They are classified into different types according to their properties and uses.<br>
         <b>Classification of Explosives</b><br>
@@ -2283,7 +2281,7 @@ P              lacer mining is a method of mining in which valuable minerals are
         `,
     },
     {
-      question: `7. Differentiate between slurry explosives and emulsion explosives.`,
+      question: `7. Differentiate between slurry explosives and emulsion explosives.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>Introduction:</b>
       
 
@@ -2380,7 +2378,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `10. What is an explosive magazine? Explain its layout, construction and safety features.`,
+      question: `10. What is an explosive magazine? Explain its layout, construction and safety features.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>1. Definition</b><br>
         An explosive magazine is a specially designed and approved building used for the safe storage of explosives.<br>
 
@@ -2495,7 +2493,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `14. What is secondary blasting? Explain Pop Shooting and Plaster Shooting.`,
+      question: `14. What is secondary blasting? Explain Pop Shooting and Plaster Shooting.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>1. Definition of Secondary Blasting (परिभाषा)</b><br>
         Secondary blasting is a method used to break large pieces of rock or boulders left after primary blasting into smaller pieces.
         <b>2. Types of Secondary Blasting</b><br>
@@ -2619,7 +2617,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `19. What is controlled blasting? Explain its objectives and importance.`,
+      question: `19. What is controlled blasting? Explain its objectives and importance.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>1. Definition (परिभाषा)</b><br>
             Controlled blasting is a blasting technique used to control rock breakage and reduce damage to the surrounding area.<br>
 
@@ -2644,7 +2642,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `20. Write short notes on:<br>
+      question: `20. Write short notes on:<span class="corner-blink">V.V.I</span><br>
                 (a) Pre-splitting<br>
                 (b) Cushion Blasting<br>`,
       answer: `
@@ -2744,7 +2742,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       answer: ``,
     },
     {
-      question: `23. Explain the construction and working principle of Dipper Shovel with a neat sketch.`,
+      question: `23. Explain the construction and working principle of Dipper Shovel with a neat sketch.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>1. Definition (परिभाषा)</b>
             A Dipper Shovel is a machine used to dig and load soil and broken rocks into dumpers in opencast mines.<br>
 
@@ -2819,7 +2817,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `25. What is a Dragline? Explain its construction and working principle with a neat sketch.`,
+      question: `25. What is a Dragline? Explain its construction and working principle with a neat sketch.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>1. Definition</b><br>
             A Dragline is a large excavating machine used in opencast mines to remove overburden and move waste material.<br>
             <b>2. Construction</b><br>
@@ -2976,7 +2974,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `29. What are the factors governing the selection of excavators in Open Cast Mines?`,
+      question: `29. What are the factors governing the selection of excavators in Open Cast Mines?<span class="corner-blink">V.V.I</span>`,
       answer: `The following factors are considered while selecting an excavator in an opencast mine:<br>
         <ol>
             <li>Type of Material: Hard rocks, soft soil or loose material.</li>
@@ -3036,7 +3034,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       answer: ``,
     },
     {
-      question: `1. What is a Bucket Wheel Excavator (BWE)? Explain its construction and working principle with a neat sketch.`,
+      question: `1. What is a Bucket Wheel Excavator (BWE)? Explain its construction and working principle with a neat sketch.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>1. Definition</b>
         A Bucket Wheel Excavator (BWE) is a large machine used in opencast mines to continuously excavate soil, soft rocks and overburden.<br>
 
@@ -3146,7 +3144,7 @@ P              lacer mining is a method of mining in which valuable minerals are
      `,
     },
     {
-      question: `5. What is a Continuous Surface Miner? Explain its construction and working principle with a neat sketch.`,
+      question: `5. What is a Continuous Surface Miner? Explain its construction and working principle with a neat sketch.<span class="corner-blink">V.V.I</span>`,
       answer: `<b>1. Definition</b><br>
         A Continuous Surface Miner (CSM) is a mining machine used in opencast mines to cut and remove minerals and rocks continuously without drilling and blasting.<br>
 
@@ -3451,7 +3449,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `13. Differentiate between Rear Discharge, Side Discharge and Bottom Discharge Dumpers.`,
+      question: `13. Differentiate between Rear Discharge, Side Discharge and Bottom Discharge Dumpers.<span class="corner-blink">V.V.I</span>`,
       answer: `
         <div class="table-container">
             <table>
@@ -3569,7 +3567,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `17. Explain the important points for the selection of a transportation system in Open Cast Mines.`,
+      question: `17. Explain the important points for the selection of a transportation system in Open Cast Mines.<span class="corner-blink">V.V.I</span>`,
       answer: `
       A transportation system is used to move coal, minerals, overburden and waste materials from one place to another in an opencast mine.<br>
 
@@ -3589,7 +3587,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       `,
     },
     {
-      question: `18. What is a Bulldozer? Explain its principle of operation and uses with a neat sketch.`,
+      question: `18. What is a Bulldozer? Explain its principle of operation and uses with a neat sketch.<span class="corner-blink">V.V.I</span>`,
       answer: `
       <b>1. Definition</b><br>
         A Bulldozer is a heavy earth-moving machine used to push soil, rocks and other materials from one place to another in opencast mines.<br>
@@ -3797,7 +3795,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       answer: ``,
     },
     {
-      question: `23. What is Box Cut? Explain its location and importance in Open Cast Mining.`,
+      question: `23. What is Box Cut? Explain its location and importance in Open Cast Mining.<span class="corner-blink">V.V.I</span>`,
       answer: `
       <b>1. Definition</b><br>
         A Box Cut is the first excavation made in an opencast mine to expose the mineral or coal seam.<br>
@@ -3864,7 +3862,7 @@ P              lacer mining is a method of mining in which valuable minerals are
     `,
     },
     {
-      question: `25. Explain the layout of Dragline working along with Shovel and Dumper.`,
+      question: `25. Explain the layout of Dragline working along with Shovel and Dumper.<span class="corner-blink">V.V.I</span>`,
       answer: `
         <b>1. Definition:</b><br>
      
@@ -3924,7 +3922,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       `,
     },
     {
-      question: `27. What is Reclamation? Explain the principles of Reclamation in Open Cast Mines.`,
+      question: `27. What is Reclamation? Explain the principles of Reclamation in Open Cast Mines.<span class="corner-blink">V.V.I</span>`,
       answer: `
         <b>1. Definition:</b><br>
        
@@ -3988,7 +3986,7 @@ P              lacer mining is a method of mining in which valuable minerals are
       `,
     },
     {
-      question: `29. Draw a neat layout of a surface coal mine with an output of 1,000 tonnes per day in a deposit having a gradient of 4°.`,
+      question: `29. Draw a neat layout of a surface coal mine with an output of 1,000 tonnes per day in a deposit having a gradient of 4°.<span class="corner-blink">V.V.I</span>`,
       answer: `
       <b>1. Introduction</b>
         A surface coal mine is used to extract coal from the ground.<br>
